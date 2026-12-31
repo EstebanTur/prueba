@@ -1,6 +1,8 @@
 /* ------------------------------------------------------------------
    DATOS DEL CONSULTORIO: completar acá. Lo que queda vacío no se muestra.
-   whatsapp: solo números, con código de país. Ej. Buenos Aires: 54911XXXXXXXX
+   El teléfono está en index.html (buscar "4428").
+   whatsapp: al cargarlo aparece el formulario que arma el mensaje.
+   Solo números, con código de país. Celular: 54911XXXXXXXX. Fijo con WhatsApp: 5411XXXXXXXX
 ------------------------------------------------------------------- */
 const CONSULTORIO = {
   whatsapp: '',
@@ -458,13 +460,18 @@ const MOTIVOS = [
   /* ---------- Turno ---------- */
   {
     $('#motivos').innerHTML = MOTIVOS.map(([m], i) => `<label><input type="radio" name="motivo" id="motivo-${i}" value="${i}"${i ? '' : ' checked'}>${m}</label>`).join('');
-    const datos = [['WhatsApp', CONSULTORIO.whatsapp && '+' + CONSULTORIO.whatsapp], ['Dirección', CONSULTORIO.direccion], ['Horarios', CONSULTORIO.horarios]];
+    const datos = [['Dirección', CONSULTORIO.direccion], ['Horarios', CONSULTORIO.horarios]];
     for (const [k, v] of datos) if (v) {
       const d = document.createElement('div'), t = document.createElement('dt'), c = document.createElement('dd');
       t.textContent = k; c.textContent = v; d.append(t, c); $('#datos').append(d);
     }
     if (CONSULTORIO.matricula) $('#mat').textContent = `. ${CONSULTORIO.matricula}`;
-    $('#falta').hidden = !!CONSULTORIO.whatsapp;
+    $('#form').hidden = !CONSULTORIO.whatsapp;
+    $('#copiar').addEventListener('click', async (e) => {
+      const b = e.currentTarget;
+      try { await navigator.clipboard.writeText('1144287000'); b.textContent = 'Copiado'; } catch { b.textContent = 'No se pudo copiar'; }
+      setTimeout(() => { b.textContent = 'Copiar número'; }, 2000);
+    });
     const armar = () => {
       const n = $('#nombre').value.trim(), m = MOTIVOS[$('#motivos :checked').value][1];
       const texto = `Hola, ${n ? `soy ${n} y ` : ''}quiero pedir un turno con el Dr. Tur Llacer ${m}. ¿Qué días hay?`;

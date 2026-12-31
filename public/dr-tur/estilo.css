@@ -165,7 +165,12 @@ label[for=nombre] { display: block; margin-top: 28px; }
 .turno .boton { background: var(--noche); width: 100%; }
 .turno .boton:hover { background: #fff; color: var(--noche); }
 .turno :focus-visible { outline-color: #fff; }
-.falta { margin-top: 14px; font-size: 16px; }
+.llamar { align-self: center; }
+.numero { display: block; font: 330 clamp(40px, 5.6vw, 82px)/1.05 var(--slab); letter-spacing: -.045em; text-decoration: none; white-space: nowrap; }
+.numero:hover { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: .14em; }
+.llamar .boton { width: auto; min-width: 150px; }
+.llamar button { min-height: 54px; background: none; border-color: var(--noche); }
+.turno form { grid-column: 2; }
 
 footer { background: var(--noche); color: #f4ded7; padding: 40px var(--lado); display: grid; grid-template-columns: 1fr 1.2fr; gap: 16px 8vw; font-size: 15px; }
 footer p:first-child { font-family: var(--slab); font-size: 17px; }
@@ -184,6 +189,7 @@ footer p:first-child { font-family: var(--slab); font-size: 17px; }
   .acciones { margin-top: 24px; }
   .lente { justify-self: center; width: calc(100% + 24px); margin-inline: -12px; }
   .estudios > header, .trayectoria > header, .ademas, .antes ul, .turno, footer { grid-template-columns: minmax(0, 1fr); }
+  .turno form { grid-column: 1; }
   .recorrido { display: block; }
   .visor { top: 68px; height: auto; background: var(--blanco); z-index: 2; padding: 14px 0 10px; gap: 10px; margin-inline: calc(var(--lado) * -1); }
   .ocular { width: min(64vw, 36svh); }

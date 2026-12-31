@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dr. Justo Tur Llacer</title>
-<meta name="claude:search" content="Landing de un consultorio de oftalmología: presenta al Dr. Justo Miguel Tur Llacer, explica con ilustraciones animadas qué pasa en cada estudio, muestra su trayectoria en una línea de tiempo y arma el mensaje de WhatsApp para pedir turno. Fondo blanco, retina en rojo oscuro y naranja. Sitio web médico, página de turnos.">
+<meta name="claude:search" content="Landing de un consultorio de oftalmología: presenta al Dr. Justo Miguel Tur Llacer, explica con ilustraciones animadas qué pasa en cada estudio, muestra su trayectoria en una línea de tiempo y da el teléfono para pedir turno. Fondo blanco, retina en rojo oscuro y naranja. Sitio web médico, página de turnos.">
 <meta name="description" content="Consultorio de oftalmología del Dr. Justo Miguel Tur Llacer: consultas, recetas de anteojos, fondo de ojo, tonometría, biomicroscopía y test de Ishihara.">
 <meta property="og:title" content="Dr. Justo Miguel Tur Llacer · Oftalmología">
 <meta property="og:description" content="Consultas, recetas de anteojos, fondo de ojo y control de presión ocular. Médico desde 1980.">
@@ -35,7 +35,7 @@
       <h1><span>Mirar</span> <span>bien</span> <span>lleva</span> <span>años.</span></h1>
       <p>Consultorio de oftalmología del Dr. Justo Miguel Tur Llacer, médico desde 1980 y jefe de servicio en el Hospital Español de 1986 a 2015.</p>
       <div class="acciones">
-        <a class="boton" href="#turno">Turnos por WhatsApp</a>
+        <a class="boton" href="tel:1144287000">Turnos: 11 4428-7000</a>
         <a class="enlace" href="#estudios">Qué estudios hace</a>
       </div>
     </div>
@@ -147,10 +147,17 @@
   <section class="turno" id="turno">
     <div>
       <h2>Turnos</h2>
-      <p>Elegís el motivo y el mensaje se arma solo. Lo mandás desde tu WhatsApp.</p>
+      <p>Por teléfono. Al llamar, contá si es por una receta de anteojos, un control o un estudio en particular.</p>
       <dl id="datos"></dl>
     </div>
-    <form id="form">
+    <div class="llamar">
+      <a class="numero" href="tel:1144287000">11 4428-7000</a>
+      <div class="acciones">
+        <a class="boton" href="tel:1144287000">Llamar</a>
+        <button type="button" id="copiar">Copiar número</button>
+      </div>
+    </div>
+    <form id="form" hidden>
       <fieldset>
         <legend>Motivo</legend>
         <div class="motivos" id="motivos"></div>
@@ -159,7 +166,6 @@
       <input id="nombre" name="nombre" autocomplete="name" maxlength="60">
       <p class="globo" id="mensaje" aria-live="polite"></p>
       <a class="boton" id="enviar" target="_blank" rel="noopener">Abrir WhatsApp con este mensaje</a>
-      <p class="falta" id="falta" hidden>Borrador: falta cargar el número de WhatsApp del consultorio.</p>
     </form>
   </section>
 </main>
