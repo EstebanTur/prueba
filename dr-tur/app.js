@@ -10,9 +10,10 @@ const CONSULTORIO = {
 
 const TRAYECTORIA = [
   { que: 'Hospital Español', detalle: '1980 a 2016', de: 1980, a: 2016 },
-  { que: 'Jefe de servicio', detalle: '1986 a 2015', de: 1986, a: 2015 },
+  { que: 'Jefe de trabajos prácticos, UBA', detalle: '1986 a 2014', de: 1986, a: 2014 },
   { que: 'Sanatorio San José', detalle: '1986 a 1999', de: 1986, a: 1999 },
   { que: 'SMATA', detalle: 'Cirujano de segmento anterior y cataratas, 1988 a 1997', de: 1988, a: 1997 },
+  { que: 'Jefe de servicio', detalle: 'Hospital Español, 2000 a 2016', de: 2000, a: 2016, destacado: true },
 ];
 
 const MOTIVOS = [
@@ -446,7 +447,7 @@ const MOTIVOS = [
     const caja = $('#tiempo'), ini = 1980, fin = 2016, pct = (a) => ((a - ini) / (fin - ini)) * 100;
     $('.eje', caja).innerHTML = [1980, 1985, 1990, 1995, 2000, 2005, 2010].map((a) => `<i style="left:${pct(a)}%">${a}</i>`).join('');
     $('ul', caja).innerHTML = TRAYECTORIA.map((t, i) =>
-      `<li style="--i:${i};--n:${pct(t.de)};--desde:${pct(t.de)}%;--largo:${pct(t.a) - pct(t.de)}"><b>${t.que}</b><span>${t.detalle}</span><em></em></li>`).join('');
+      `<li${t.destacado ? ' class="destacado"' : ''} style="--i:${i};--n:${pct(t.de)};--desde:${pct(t.de)}%;--largo:${pct(t.a) - pct(t.de)}"><b>${t.que}</b><span>${t.detalle}</span><em></em></li>`).join('');
     if (!quieto) {
       caja.classList.add('espera');
       const ver = new IntersectionObserver(([e]) => { if (e.isIntersecting) { caja.classList.remove('espera'); ver.disconnect(); } }, { threshold: 0.3 });
