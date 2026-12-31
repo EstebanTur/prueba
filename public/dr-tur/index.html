@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dr. Justo Tur Llacer</title>
+<meta name="claude:search" content="Landing de un consultorio de oftalmología: presenta al Dr. Justo Miguel Tur Llacer, explica con ilustraciones animadas qué pasa en cada estudio, muestra su trayectoria en una línea de tiempo y arma el mensaje de WhatsApp para pedir turno. Fondo blanco, retina en rojo oscuro y naranja. Sitio web médico, página de turnos.">
+<meta name="description" content="Consultorio de oftalmología del Dr. Justo Miguel Tur Llacer: consultas, recetas de anteojos, fondo de ojo, tonometría, biomicroscopía y test de Ishihara.">
+<meta property="og:title" content="Dr. Justo Miguel Tur Llacer · Oftalmología">
+<meta property="og:description" content="Consultas, recetas de anteojos, fondo de ojo y control de presión ocular. Médico desde 1980.">
+<meta property="og:image" content="doctor.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23ee5a30'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%231c0805'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hepta+Slab:wght@300..600&family=Instrument+Sans:wght@400..600&display=swap">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+<a class="saltar" href="#estudios">Ir al contenido</a>
+
+<header class="barra">
+  <a class="marca" href="#inicio">Dr. Justo Tur Llacer</a>
+  <nav aria-label="Secciones">
+    <a href="#estudios">Estudios</a>
+    <a href="#trayectoria">Trayectoria</a>
+    <a href="#antes">Antes de venir</a>
+  </nav>
+  <a class="boton chico" href="#turno">Turnos</a>
+</header>
+
+<main>
+  <section class="inicio" id="inicio">
+    <div class="titular">
+      <h1><span>Mirar</span> <span>bien</span> <span>lleva</span> <span>años.</span></h1>
+      <p>Consultorio de oftalmología del Dr. Justo Miguel Tur Llacer, médico desde 1980 y jefe de servicio en el Hospital Español de 1986 a 2015.</p>
+      <div class="acciones">
+        <a class="boton" href="#turno">Turnos por WhatsApp</a>
+        <a class="enlace" href="#estudios">Qué estudios hace</a>
+      </div>
+    </div>
+    <figure class="lente">
+      <svg id="aro" viewBox="0 0 600 600" aria-hidden="true"></svg>
+      <img src="doctor.jpg" width="1000" height="1000" alt="El Dr. Justo Miguel Tur Llacer, de guardapolvo blanco, en su consultorio con sus diplomas detrás">
+    </figure>
+  </section>
+
+  <section class="estudios" id="estudios">
+    <header>
+      <h2>Qué pasa en cada estudio</h2>
+      <p>De un lado del aparato está el médico y del otro estás vos. Acá se ve lo que ve cada uno.</p>
+    </header>
+    <div class="recorrido">
+      <div class="visor">
+        <div class="ocular" id="ocular">
+          <div class="parpado arriba"></div><div class="parpado abajo"></div>
+        </div>
+        <p id="epigrafe"></p>
+      </div>
+      <ol id="lista">
+        <li>
+          <h3>Consulta oftalmológica</h3>
+          <p>Contás qué te pasa, se repasan tus antecedentes y se examinan los dos ojos. De ahí sale qué estudios hacen falta en tu caso.</p>
+        </li>
+        <li>
+          <h3>Refracción y receta de anteojos</h3>
+          <p>Vas comparando lentes hasta dar con la graduación que necesitás, para lejos y para cerca. Con ese resultado se hace la receta.</p>
+          <div class="unodos" role="group" aria-label="Comparar lentes">
+            <span>¿Con cuál se lee mejor?</span>
+            <button type="button" data-lente="1" aria-pressed="false">Uno</button>
+            <button type="button" data-lente="2" aria-pressed="true">Dos</button>
+          </div>
+        </li>
+        <li>
+          <h3>Autorrefractometría</h3>
+          <p>Apoyás el mentón y mirás un dibujo al fondo del aparato. En segundos da una primera medida de miopía, hipermetropía o astigmatismo, que después se ajusta con vos.</p>
+        </li>
+        <li>
+          <h3>Fondo de ojo</h3>
+          <p>A través de la pupila se observan la retina, la mácula y el nervio óptico. Es un control de rutina importante si tenés diabetes o hipertensión.</p>
+        </li>
+        <li>
+          <h3>Oftalmoscopía binocular indirecta</h3>
+          <p>El médico lleva una luz en la frente y sostiene una lupa delante de tu ojo. Así ve la retina en relieve y llega hasta la periferia.</p>
+        </li>
+        <li>
+          <h3>Biomicroscopía</h3>
+          <p>Con la lámpara de hendidura, un haz fino de luz recorre la córnea, el iris y el cristalino con aumento. Permite ver, entre otras cosas, una catarata.</p>
+        </li>
+        <li>
+          <h3>Tonometría</h3>
+          <p>Mide la presión del ojo, un dato central para detectar y seguir el glaucoma, que al principio suele no dar síntomas.</p>
+        </li>
+        <li>
+          <h3>Test de Ishihara</h3>
+          <p>Láminas de puntos de colores con un número escondido. Sirven para detectar dificultades para distinguir rojos y verdes.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="retina" id="retina">
+    <canvas id="fondo" role="img" aria-label="Ilustración de una retina: el nervio óptico, la mácula y los vasos sanguíneos, iluminados por una luz que se mueve"></canvas>
+    <div>
+      <h2>La retina deja ver los vasos sanguíneos sin cortar nada</h2>
+      <p>Por eso el fondo de ojo también dice cosas de la diabetes y la presión arterial. <span class="con-mouse">Con el mouse movés la luz.</span><span class="con-dedo">Con el dedo movés la luz.</span></p>
+    </div>
+  </section>
+
+  <section class="trayectoria" id="trayectoria">
+    <header>
+      <h2>Hospital, quirófano y cátedra</h2>
+      <p>Se recibió en 1980 y ese mismo año entró al Hospital Español, donde estuvo hasta 2016.</p>
+    </header>
+    <div class="tiempo" id="tiempo">
+      <div class="eje" aria-hidden="true"></div>
+      <ul></ul>
+    </div>
+    <div class="ademas">
+      <article>
+        <h3>Lo que operó y trató</h3>
+        <p>Cirugía de cataratas y de segmento anterior. Tratamientos con láser de argón, maculopatías y angiopatías, y aplicación de antiangiogénicos.</p>
+        <p><b>Hoy atiende en consultorio</b>, con esa experiencia puesta en el diagnóstico.</p>
+      </article>
+      <article>
+        <h3>Docencia en la UBA</h3>
+        <p>Jefe de trabajos prácticos, nombrado por la Universidad de Buenos Aires en 1986. Tomaba finales de la UBA en el hospital.</p>
+      </article>
+      <article>
+        <h3>Formación afuera</h3>
+        <p>Dos congresos en el Bascom Palmer, en Estados Unidos, y el meeting de la Academia de Oftalmología de 1992.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="antes" id="antes">
+    <h2>Antes de venir</h2>
+    <ul>
+      <li><h3>Traé tus anteojos</h3><p>Los que usás ahora, aunque ya no te sirvan, y la última receta si la tenés.</p></li>
+      <li><h3>Avisá si usás lentes de contacto</h3><p>Puede hacer falta dejar de usarlas un tiempo antes de medir. Se confirma al dar el turno.</p></li>
+      <li><h3>Vení sin manejar</h3><p>Si hay que dilatar la pupila, vas a ver borroso de cerca y te va a molestar la luz por unas horas.</p></li>
+      <li><h3>Anotá tu medicación</h3><p>Sobre todo si tenés diabetes, hipertensión o antecedentes de glaucoma en la familia.</p></li>
+    </ul>
+    <p class="guardia">Una pérdida brusca de visión, destellos con manchas nuevas o un golpe en el ojo son para ir a una guardia oftalmológica en el momento, sin esperar turno.</p>
+  </section>
+
+  <section class="turno" id="turno">
+    <div>
+      <h2>Turnos</h2>
+      <p>Elegís el motivo y el mensaje se arma solo. Lo mandás desde tu WhatsApp.</p>
+      <dl id="datos"></dl>
+    </div>
+    <form id="form">
+      <fieldset>
+        <legend>Motivo</legend>
+        <div class="motivos" id="motivos"></div>
+      </fieldset>
+      <label for="nombre">Tu nombre</label>
+      <input id="nombre" name="nombre" autocomplete="name" maxlength="60">
+      <p class="globo" id="mensaje" aria-live="polite"></p>
+      <a class="boton" id="enviar" target="_blank" rel="noopener">Abrir WhatsApp con este mensaje</a>
+      <p class="falta" id="falta" hidden>Borrador: falta cargar el número de WhatsApp del consultorio.</p>
+    </form>
+  </section>
+</main>
+
+<footer>
+  <p>Dr. Justo Miguel Tur Llacer. Oftalmología<span id="mat"></span></p>
+  <p>Las imágenes de los estudios son ilustraciones y no sirven para diagnosticar. La información de esta página no reemplaza una consulta.</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
