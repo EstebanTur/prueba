@@ -1,12 +1,9 @@
 /* ------------------------------------------------------------------
-   DATOS DEL CONSULTORIO: completar acá. Lo que queda vacío no se muestra.
-   El teléfono está en index.html (buscar "4428").
-   whatsapp: al cargarlo aparece el formulario que arma el mensaje.
-   Solo números, con código de país. Celular: 54911XXXXXXXX. Fijo con WhatsApp: 5411XXXXXXXX
+   DATOS DEL CONSULTORIO. Lo que queda vacío no se muestra.
+   El teléfono y la matrícula también están escritos en index.html.
 ------------------------------------------------------------------- */
 const CONSULTORIO = {
-  whatsapp: '',
-  matricula: '',
+  whatsapp: '5491153355822',
   direccion: '',
   horarios: '',
 };
@@ -465,11 +462,9 @@ const MOTIVOS = [
       const d = document.createElement('div'), t = document.createElement('dt'), c = document.createElement('dd');
       t.textContent = k; c.textContent = v; d.append(t, c); $('#datos').append(d);
     }
-    if (CONSULTORIO.matricula) $('#mat').textContent = `. ${CONSULTORIO.matricula}`;
-    $('#form').hidden = !CONSULTORIO.whatsapp;
     $('#copiar').addEventListener('click', async (e) => {
       const b = e.currentTarget;
-      try { await navigator.clipboard.writeText('1144287000'); b.textContent = 'Copiado'; } catch { b.textContent = 'No se pudo copiar'; }
+      try { await navigator.clipboard.writeText('1153355822'); b.textContent = 'Copiado'; } catch { b.textContent = 'No se pudo copiar'; }
       setTimeout(() => { b.textContent = 'Copiar número'; }, 2000);
     });
     const armar = () => {
